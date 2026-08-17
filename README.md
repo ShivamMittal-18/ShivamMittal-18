@@ -13,7 +13,7 @@
 <a href="https://github.com/ShivamMittal-18">GitHub</a>
    ◆    <a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">LinkedIn</a>
 
-<br><br>
+<br>
 
 `BUILD`   ◆   `LEARN`   ◆   `SOLVE`   ◆   `CREATE`
 

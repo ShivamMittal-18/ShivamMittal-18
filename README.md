@@ -1,287 +1,296 @@
 <div align="center">
 
-# ✦ SHIVAM MITTAL ✦
+# 𝑺𝑯𝑰𝑽𝑨𝑴 𝑴𝑰𝑻𝑻𝑨𝑳
 
-### `ECE @ MNIT JAIPUR` · `SOFTWARE ENGINEER` · `AI/ML ENTHUSIAST`
+### `Electronics & Communication Engineering` · `MNIT Jaipur`
 
-<br/>
+**Software Engineering · Artificial Intelligence · Machine Learning · DSA**
+
+<br>
 
 <a href="https://github.com/ShivamMittal-18">
-  <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=d4af37"/>
+  <strong>GitHub</strong>
 </a>
+&nbsp;&nbsp; ◆ &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">
-  <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=d4af37"/>
+  <strong>LinkedIn</strong>
 </a>
 
-<br/><br/>
+<br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&section=header"/>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-### `BUILDING • LEARNING • SOLVING`
+### `BUILD • LEARN • SOLVE • CREATE`
 
-</div>
-
----
-
-<div align="center">
-
-## `01` — ABOUT ME
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 </div>
+
+<br>
+
+## ✦ WHO AM I?
 
 I'm **Shivam Mittal**, a final-year **Electronics & Communication Engineering student at MNIT Jaipur**.
 
-I like working at the intersection of **software engineering, artificial intelligence, machine learning and problem solving**.
+I enjoy building at the intersection of **software engineering and intelligent systems** — from full-stack applications and backend systems to machine learning models, AI agents, and research projects.
 
-My approach is simple:
+I don't like learning technologies just for the sake of knowing them.
 
-> **Learn something → Build something → Break it → Understand it → Build it better.**
+**I prefer to learn by building.**
 
-Currently exploring **AI systems, machine learning, backend engineering, scalable applications and algorithms**.
-
----
-
-<div align="center">
-
-## `02` — WHAT I DO
-
-</div>
-
-<table>
-<tr>
-<td width="50%">
-
-### ◈ SOFTWARE
-
-Building modern, scalable applications using:
-
-`Next.js` · `React` · `Node.js` · `Express`
-
-`MongoDB` · `PostgreSQL` · `Convex`
-
-</td>
-
-<td width="50%">
-
-### ◈ ARTIFICIAL INTELLIGENCE
-
-Exploring:
-
-`Machine Learning` · `Deep Learning`
-
-`Generative AI` · `LLMs` · `AI Agents`
-
-`NLP` · `Graph Learning`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### ◈ PROBLEM SOLVING
-
-Currently strengthening:
-
-`Data Structures & Algorithms`
-
-`Graph Algorithms` · `Dynamic Programming`
-
-`Competitive Problem Solving`
-
-</td>
-
-<td width="50%">
-
-### ◈ RESEARCH
-
-Interested in:
-
-`ML Research` · `Optimization`
-
-`Graph Neural Networks`
-
-`Vehicle Routing Problems`
-
-</td>
-</tr>
-</table>
+```text
+                    ┌─────────────────────────┐
+                    │       SHIVAM MITTAL      │
+                    └────────────┬────────────┘
+                                 │
+              ┌──────────────────┼──────────────────┐
+              │                  │                  │
+              ▼                  ▼                  ▼
+        SOFTWARE ENG.          AI / ML             DSA
+              │                  │                  │
+              ▼                  ▼                  ▼
+         Full Stack          GenAI / LLMs      Problem Solving
+              │                  │                  │
+              └──────────────────┼──────────────────┘
+                                 │
+                                 ▼
+                         REAL WORLD PRODUCTS
+```
 
 ---
 
-<div align="center">
+## ✦ CURRENTLY
 
-## `03` — TECH STACK
+|    |                                                     |
+| -- | --------------------------------------------------- |
+| 🎓 | **B.Tech ECE — MNIT Jaipur**                        |
+| 🔬 | Exploring **Machine Learning & AI Research**        |
+| 🤖 | Building **AI-powered applications & agents**       |
+| 💻 | Strengthening **DSA & Software Engineering**        |
+| 🌐 | Building with **Next.js & modern web technologies** |
+| 🧠 | Learning **Generative AI, LLMs & scalable systems** |
 
-<br/>
+---
+
+# ✦ TECHNICAL ARSENAL
 
 ### LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts&theme=dark"/>
+`Java` · `Python` · `C++` · `JavaScript` · `TypeScript`
 
-### DEVELOPMENT
+### FRONTEND
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,tailwind&theme=dark"/>
+`Next.js` · `React` · `Tailwind CSS`
 
-### AI / ML
+### BACKEND
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
+`Node.js` · `Express.js` · `REST APIs`
 
-### DATABASES & TOOLS
+### AI / MACHINE LEARNING
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,docker,git,github,vercel&theme=dark"/>
+`PyTorch` · `TensorFlow` · `Scikit-Learn` · `Pandas` · `NumPy`
 
-</div>
+`Machine Learning` · `Deep Learning` · `NLP` · `LLMs` · `AI Agents`
+
+### DATABASES / TOOLS
+
+`MongoDB` · `PostgreSQL` · `Convex` · `Git` · `Docker` · `Vercel`
 
 ---
 
-<div align="center">
+# ✦ SELECTED WORK
 
-## `04` — FEATURED WORK
-
-</div>
-
-### ◇ ResearchMind
+### 01 — ResearchMind
 
 **Multi-Agent AI Research System**
 
-An AI-powered research platform designed to automate the research workflow by combining specialized agents for web search, information extraction, analysis and report generation.
+> An AI-powered research platform that coordinates specialized agents to search, analyze and synthesize information into structured research reports.
+
+**Stack**
 
 `Python` `LangChain` `LLMs` `Tavily` `Streamlit`
 
+**Focus**
+
+`Multi-Agent Systems` · `AI Research` · `Information Retrieval`
+
 ---
 
-### ◇ HLGP — Large Scale CVRP
+### 02 — HLGP / CVRP
 
 **Hierarchical Learning for Graph Partitioning**
 
-Reproduction and experimentation around hierarchical graph partitioning for solving large-scale **Capacitated Vehicle Routing Problems**.
+> Research-oriented implementation and reproduction of hierarchical graph partitioning techniques for solving large-scale Capacitated Vehicle Routing Problems.
+
+**Stack**
 
 `Python` `PyTorch` `Graph Learning` `Optimization`
 
+**Focus**
+
+`Machine Learning Research` · `Graph Partitioning` · `Vehicle Routing`
+
 ---
 
-### ◇ Meetrix
+### 03 — Meetrix
 
-**Enterprise Video Conferencing Platform**
+**Enterprise Video Conferencing**
 
-A modern real-time video conferencing application built for collaborative communication and online meetings.
+> A modern real-time video conferencing platform designed for meetings, communication and collaboration.
+
+**Stack**
 
 `Next.js 14` `Stream.io` `Clerk` `Tailwind CSS`
 
+**Focus**
+
+`Full Stack` · `Real-Time Systems` · `Web Applications`
+
 ---
 
-### ◇ SplitUp
+### 04 — SplitUp
 
-**AI-Powered Expense Management**
+**Expense Management Platform**
 
-A modern expense splitting application designed to simplify group expenses, tracking and settlements.
+> A modern application for managing group expenses, tracking contributions and simplifying settlements.
+
+**Stack**
 
 `Next.js 14` `Convex` `Tailwind CSS`
 
+**Focus**
+
+`Product Development` · `Full Stack` · `Cloud Backend`
+
 ---
 
-<div align="center">
+# ✦ EXPERIENCE
 
-## `05` — EXPERIENCE
+### Machine Learning Research Intern
 
-</div>
-
-### 🔬 Machine Learning Research Intern
-
-**IIT (ISM) Dhanbad · May 2026 — July 2026**
+**IIT (ISM) Dhanbad**
+`May 2026 — July 2026`
 
 Worked on reproducing **Hierarchical Learning for Graph Partitioning (HLGP)** models for the **Capacitated Vehicle Routing Problem (CVRP)** using Python and PyTorch.
 
 ---
 
-### 💻 Full Stack Developer Intern
+### Full Stack Developer Intern
 
-**Re-Verse Green Clothing Pvt. Ltd. · May 2025 — July 2025**
+**Re-Verse Green Clothing Pvt. Ltd.**
+`May 2025 — July 2025`
 
 Developed a **Newsletter Management System** and worked across the full-stack development lifecycle.
 
 ---
 
-<div align="center">
-
-## `06` — CURRENTLY LEARNING
-
-<br/>
+# ✦ THE THINGS I'M LEARNING
 
 ```text
-                    ┌─────────────────────┐
-                    │    SOFTWARE ENG.    │
-                    └──────────┬──────────┘
-                               │
-              ┌────────────────┼────────────────┐
-              │                │                │
-              ▼                ▼                ▼
-           BACKEND            AI/ML            DSA
-              │                │                │
-              ▼                ▼                ▼
-          SYSTEMS           GENAI/LLMs       ALGORITHMS
-              │                │                │
-              └────────────────┼────────────────┘
-                               │
-                               ▼
-                       REAL WORLD PRODUCTS
+SOFTWARE
+────────────────────────────────────────────
+Backend Engineering
+System Design
+Scalable Applications
+API Architecture
+
+
+ARTIFICIAL INTELLIGENCE
+────────────────────────────────────────────
+Machine Learning
+Deep Learning
+Generative AI
+LLMs
+Agentic AI
+NLP
+
+
+PROBLEM SOLVING
+────────────────────────────────────────────
+Data Structures
+Algorithms
+Graph Algorithms
+Dynamic Programming
+Optimization
+
+
+RESEARCH
+────────────────────────────────────────────
+Graph Learning
+Combinatorial Optimization
+Vehicle Routing
+ML Reproduction
 ```
 
+---
+
+# ✦ ENGINEERING PHILOSOPHY
+
+<div align="center">
+
+### "Don't just use the technology. Understand it."
+
+<br>
+
+**Learn → Build → Break → Debug → Understand → Improve**
+
+<br>
+
+I believe real learning happens when theory meets implementation.
+
 </div>
 
 ---
 
+# ✦ GITHUB
+
 <div align="center">
 
-## `07` — GITHUB
+### `CODE IS WHERE IDEAS BECOME REAL.`
 
-<br/>
+<br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ShivamMittal-18&show_icons=true&hide_border=true&bg_color=000000&title_color=d4af37&icon_color=d4af37&text_color=ffffff&ring_color=d4af37&count_private=true"/>
+**Repositories**
+Building projects across software engineering, AI/ML and research.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamMittal-18&layout=compact&hide_border=true&bg_color=000000&title_color=d4af37&text_color=ffffff"/>
+<br>
 
-<br/><br/>
+<a href="https://github.com/ShivamMittal-18?tab=repositories">
+  <strong>→ EXPLORE MY PROJECTS</strong>
+</a>
 
-<img src="https://streak-stats.demolab.com?user=ShivamMittal-18&hide_border=true&background=000000&ring=d4af37&fire=d4af37&currStreakLabel=d4af37&sideLabels=d4af37&currStreakNum=ffffff&sideNums=ffffff&dates=888888"/>
+<br><br>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 </div>
 
----
+# ✦ LET'S CONNECT
 
 <div align="center">
 
-## `08` — PHILOSOPHY
+If you're interested in **Software Engineering, AI/ML, Research, DSA or building interesting products**, let's connect.
 
-<br/>
-
-### **"Build things that make you better."**
-
-I don't want to just collect technologies.
-
-I want to **understand them, build with them, and solve meaningful problems with them.**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=2&section=footer"/>
-
-<br/>
-
-### ✦ BUILD · LEARN · SOLVE · REPEAT ✦
-
-<br/>
+<br>
 
 <a href="https://github.com/ShivamMittal-18">
-<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-d4af37?style=for-the-badge&logo=github&logoColor=000000"/>
+  <strong>GITHUB</strong>
 </a>
+
+    ◆    
 
 <a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-d4af37?style=for-the-badge&logo=linkedin&logoColor=000000"/>
+  <strong>LINKEDIN</strong>
 </a>
 
-<br/><br/>
+<br><br>
 
-<sub>© 2026 Shivam Mittal · Crafted with curiosity.</sub>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### `BUILD. LEARN. SOLVE. REPEAT.`
+
+<br>
+
+<sub>© 2026 Shivam Mittal</sub>
 
 </div>

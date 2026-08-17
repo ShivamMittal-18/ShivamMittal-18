@@ -1,21 +1,21 @@
 <div align="center">
 
-# ✦ SHIVAM MITTAL ✦
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=SHIVAM%20MITTAL&fontSize=60&fontAlignY=38&animation=fadeIn" width="100%" alt="Shivam Mittal Header"/>
 
-### `ECE @ MNIT JAIPUR`  ·  `SOFTWARE ENGINEER`  ·  `AI / ML`
+  ### `ECE @ MNIT JAIPUR` &nbsp;·&nbsp; `SOFTWARE ENGINEER` &nbsp;·&nbsp; `AI / ML`
 
-<br>
+  <br>
 
-**Building intelligent systems, useful products & solving challenging problems.**
+  **Building intelligent systems, useful products & solving challenging problems.**
 
-<br>
+  <br>
 
-<a href="https://github.com/ShivamMittal-18">GitHub</a>
-   ◆    <a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">LinkedIn</a>
+  [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a)
+  [![GitHub Badge](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivamMittal-18)
 
-<br>
+  <br><br>
 
-`BUILD`   ◆   `LEARN`   ◆   `SOLVE`   ◆   `CREATE`
+  ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=61AFEF&center=true&vCenter=true&width=500&lines=BUILD%20%E2%97%86%20LEARN%20%E2%97%86%20SOLVE%20%E2%97%86%20CREATE;Learn%20%E2%86%92%20Build%20%E2%86%92%20Break%20%E2%86%92%20Improve)
 
 </div>
 
@@ -29,11 +29,9 @@
 
 I'm **Shivam Mittal**, a final-year **Electronics & Communication Engineering student at MNIT Jaipur**.
 
-I enjoy working where **software engineering meets AI/ML** — building full-stack products, intelligent applications and research-driven systems.
+I enjoy working where **software engineering meets AI/ML** — building full-stack products, intelligent applications, and research-driven systems.
 
 I believe in learning by building:
-
-**Learn → Build → Break → Understand → Improve**
 
 </td>
 
@@ -41,28 +39,20 @@ I believe in learning by building:
 
 ## ✦ AT A GLANCE
 
-🎓 **MNIT Jaipur**
-Electronics & Communication Engineering
+🎓 **MNIT Jaipur**  
+*Electronics & Communication Engineering*
 
-<br>
+💻 **Focus**  
+*Software Engineering · Backend*
 
-💻 **Focus**
-Software Engineering · Backend
+🤖 **Interests**  
+*AI · ML · GenAI · LLMs*
 
-<br>
+🧠 **Problem Solving**  
+*DSA · Graphs · Optimization*
 
-🤖 **Interests**
-AI · ML · GenAI · LLMs
-
-<br>
-
-🧠 **Problem Solving**
-DSA · Graphs · Optimization
-
-<br>
-
-🔬 **Research**
-Graph Learning · CVRP
+🔬 **Research**  
+*Graph Learning · CVRP*
 
 </td>
 </tr>
@@ -74,67 +64,37 @@ Graph Learning · CVRP
 
 ## ✦ WHAT I WORK WITH
 
+<br>
+
+### 💻 Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### 🌐 Web & Frameworks
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### 🤖 AI, ML & Data
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### ⚙️ Databases & Tools
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
 </div>
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-### 💻
-
-**LANGUAGES**
-
-`Java`
-`Python`
-`C++`
-`JavaScript`
-`TypeScript`
-
-</td>
-
-<td align="center" width="25%">
-
-### 🌐
-
-**DEVELOPMENT**
-
-`Next.js`
-`React`
-`Node.js`
-`Express`
-`Tailwind`
-
-</td>
-
-<td align="center" width="25%">
-
-### 🤖
-
-**AI / ML**
-
-`PyTorch`
-`TensorFlow`
-`Scikit-Learn`
-`Pandas`
-`NumPy`
-
-</td>
-
-<td align="center" width="25%">
-
-### ⚙️
-
-**TOOLS**
-
-`MongoDB`
-`PostgreSQL`
-`Git`
-`Docker`
-`Vercel`
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -152,13 +112,13 @@ Graph Learning · CVRP
 
 **Multi-Agent AI Research System**
 
-An AI research platform that coordinates specialized agents to search, analyze and synthesize information into structured reports.
+An AI research platform that coordinates specialized agents to search, analyze, and synthesize information into structured reports.
 
-**`Python` · `LangChain` · `LLMs` · `Tavily` · `Streamlit`**
+`Python` · `LangChain` · `LLMs` · `Tavily` · `Streamlit`
 
 <br>
 
-<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+[![View Project](https://img.shields.io/badge/View_Project-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivamMittal-18)
 
 </td>
 
@@ -170,11 +130,11 @@ An AI research platform that coordinates specialized agents to search, analyze a
 
 Research-oriented work reproducing HLGP approaches for large-scale **Capacitated Vehicle Routing Problems**.
 
-**`Python` · `PyTorch` · `Graph Learning` · `Optimization`**
+`Python` · `PyTorch` · `Graph Learning` · `Optimization`
 
 <br>
 
-<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+[![View Project](https://img.shields.io/badge/View_Project-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivamMittal-18)
 
 </td>
 </tr>
@@ -188,11 +148,11 @@ Research-oriented work reproducing HLGP approaches for large-scale **Capacitated
 
 A modern real-time video conferencing platform built for communication and collaboration.
 
-**`Next.js 14` · `Stream.io` · `Clerk` · `Tailwind`**
+`Next.js 14` · `Stream.io` · `Clerk` · `Tailwind`
 
 <br>
 
-<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+[![View Project](https://img.shields.io/badge/View_Project-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivamMittal-18)
 
 </td>
 
@@ -202,13 +162,13 @@ A modern real-time video conferencing platform built for communication and colla
 
 **Expense Management Platform**
 
-A modern application for managing group expenses, tracking contributions and simplifying settlements.
+A modern application for managing group expenses, tracking contributions, and simplifying settlements.
 
-**`Next.js 14` · `Convex` · `Tailwind`**
+`Next.js 14` · `Convex` · `Tailwind`
 
 <br>
 
-<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+[![View Project](https://img.shields.io/badge/View_Project-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivamMittal-18)
 
 </td>
 </tr>
@@ -223,8 +183,7 @@ A modern application for managing group expenses, tracking contributions and sim
 ## ✦ EXPERIENCE
 
 ### 🔬 ML Research Intern
-
-**IIT (ISM) Dhanbad**
+**IIT (ISM) Dhanbad**  
 `May 2026 — July 2026`
 
 Reproduced and experimented with **HLGP models for CVRP** using Python and PyTorch.
@@ -232,8 +191,7 @@ Reproduced and experimented with **HLGP models for CVRP** using Python and PyTor
 <br>
 
 ### 💻 Full Stack Developer Intern
-
-**Re-Verse Green Clothing Pvt. Ltd.**
+**Re-Verse Green Clothing Pvt. Ltd.**  
 `May 2025 — July 2025`
 
 Built a **Newsletter Management System** and worked across the full-stack development lifecycle.
@@ -245,26 +203,18 @@ Built a **Newsletter Management System** and worked across the full-stack develo
 ## ✦ EDUCATION
 
 ### 🎓 MNIT Jaipur
-
-**B.Tech — Electronics & Communication Engineering**
-
+**B.Tech — Electronics & Communication Engineering**  
 `2022 — 2026`
 
 <br>
 
 ### COURSEWORK & INTERESTS
-
-`Data Structures & Algorithms`
-
-`Machine Learning`
-
-`Deep Learning`
-
-`Database Systems`
-
-`Computer Networks`
-
-`Artificial Intelligence`
+• `Data Structures & Algorithms`  
+• `Machine Learning`  
+• `Deep Learning`  
+• `Database Systems`  
+• `Computer Networks`  
+• `Artificial Intelligence`
 
 </td>
 </tr>
@@ -285,11 +235,10 @@ Built a **Newsletter Management System** and worked across the full-stack develo
 **01**
 
 ### AI / GENAI
-
-LLMs
-AI Agents
-RAG
-NLP
+LLMs  
+AI Agents  
+RAG  
+NLP  
 
 </td>
 
@@ -298,11 +247,10 @@ NLP
 **02**
 
 ### SOFTWARE
-
-Backend Systems
-System Design
-APIs
-Scalability
+Backend Systems  
+System Design  
+APIs  
+Scalability  
 
 </td>
 
@@ -311,11 +259,10 @@ Scalability
 **03**
 
 ### PROBLEM SOLVING
-
-DSA
-Graph Algorithms
-Dynamic Programming
-Optimization
+DSA  
+Graph Algorithms  
+Dynamic Programming  
+Optimization  
 
 </td>
 
@@ -324,15 +271,29 @@ Optimization
 **04**
 
 ### RESEARCH
-
-Graph Learning
-CVRP
-ML Reproduction
-Experimentation
+Graph Learning  
+CVRP  
+ML Reproduction  
+Experimentation  
 
 </td>
 </tr>
 </table>
+
+---
+
+<div align="center">
+
+## ✦ GITHUB STATS
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShivamMittal-18&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShivamMittal-18&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+</div>
 
 ---
 
@@ -344,9 +305,9 @@ Experimentation
 
 > **Don't just use the technology. Understand it.**
 
-I enjoy going beyond tutorials and documentation — implementing concepts, debugging failures and understanding what happens underneath.
+I enjoy going beyond tutorials and documentation — implementing concepts, debugging failures, and understanding what happens underneath.
 
-**Theory → Implementation → Experiment → Understanding**
+`Theory` → `Implementation` → `Experiment` → `Understanding`
 
 </td>
 
@@ -372,27 +333,13 @@ It's to become really good at **building things that matter.**
 
 <br>
 
-<a href="https://github.com/ShivamMittal-18">
-
-**GITHUB**
-
-</a>
-
-    ◆    
-
-<a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">
-
-**LINKEDIN**
-
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShivamMittal-18)
+&nbsp;&nbsp;&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a)
 
 <br><br>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-### `BUILD • LEARN • SOLVE • REPEAT`
-
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" width="100%"/>
 
 <sub>© 2026 Shivam Mittal</sub>
 

@@ -1,132 +1,399 @@
 <div align="center">
 
-# SHIVAM MITTAL
+# ✦ SHIVAM MITTAL ✦
 
-**Electronics & Communication Engineering · MNIT Jaipur**
+### `ECE @ MNIT JAIPUR`  ·  `SOFTWARE ENGINEER`  ·  `AI / ML`
 
-Software Engineering · Machine Learning · Artificial Intelligence
+<br>
+
+**Building intelligent systems, useful products & solving challenging problems.**
 
 <br>
 
 <a href="https://github.com/ShivamMittal-18">GitHub</a>
-  ·   <a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">LinkedIn</a>
+   ◆    <a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">LinkedIn</a>
+
+<br><br>
+
+`BUILD`   ◆   `LEARN`   ◆   `SOLVE`   ◆   `CREATE`
 
 </div>
 
 ---
 
-## About
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I'm a final-year **Electronics & Communication Engineering student at MNIT Jaipur** with interests in **software engineering, machine learning, artificial intelligence, and problem solving**.
+## ✦ ABOUT ME
 
-I enjoy building full-stack applications, developing AI-powered systems, and working on research-oriented machine learning problems.
+I'm **Shivam Mittal**, a final-year **Electronics & Communication Engineering student at MNIT Jaipur**.
 
-### Focus
+I enjoy working where **software engineering meets AI/ML** — building full-stack products, intelligent applications and research-driven systems.
 
-* **Software Engineering** — Full-stack development, backend systems, APIs
-* **AI / ML** — Machine learning, deep learning, LLMs, AI agents
-* **Problem Solving** — Data structures, algorithms, graph problems
-* **Research** — Graph learning and combinatorial optimization
+I believe in learning by building:
 
----
+**Learn → Build → Break → Understand → Improve**
 
-## Tech Stack
+</td>
 
-**Languages**
+<td width="50%" valign="top">
 
-`Java` · `Python` · `C++` · `JavaScript` · `TypeScript`
+## ✦ AT A GLANCE
 
-**Development**
-
-`Next.js` · `React` · `Node.js` · `Express.js` · `Tailwind CSS`
-
-**AI / ML**
-
-`PyTorch` · `TensorFlow` · `Scikit-Learn` · `Pandas` · `NumPy` · `LangChain`
-
-**Databases & Tools**
-
-`MongoDB` · `PostgreSQL` · `Convex` · `Git` · `Docker` · `Vercel`
-
----
-
-## Selected Projects
-
-### ResearchMind
-
-**Multi-Agent AI Research System**
-
-AI-powered research platform that uses specialized agents to search, analyze, and synthesize information into structured research reports.
-
-`Python` · `LangChain` · `LLMs` · `Tavily` · `Streamlit`
-
----
-
-### HLGP — CVRP
-
-**Hierarchical Learning for Graph Partitioning**
-
-Research implementation focused on hierarchical graph partitioning for solving large-scale **Capacitated Vehicle Routing Problems**.
-
-`Python` · `PyTorch` · `Graph Learning` · `Optimization`
-
----
-
-### Meetrix
-
-**Enterprise Video Conferencing**
-
-Real-time video conferencing platform built for meetings, communication, and collaboration.
-
-`Next.js 14` · `Stream.io` · `Clerk` · `Tailwind CSS`
-
----
-
-### SplitUp
-
-**Expense Management Platform**
-
-Full-stack application for managing group expenses, tracking contributions, and simplifying settlements.
-
-`Next.js 14` · `Convex` · `Tailwind CSS`
-
----
-
-## Experience
-
-**Machine Learning Research Intern — IIT (ISM) Dhanbad**
-`May 2026 – July 2026`
-
-Worked on reproducing **HLGP models for the Capacitated Vehicle Routing Problem (CVRP)** using Python and PyTorch.
+🎓 **MNIT Jaipur**
+Electronics & Communication Engineering
 
 <br>
 
-**Full Stack Developer Intern — Re-Verse Green Clothing Pvt. Ltd.**
-`May 2025 – July 2025`
+💻 **Focus**
+Software Engineering · Backend
 
-Developed a **Newsletter Management System** and contributed to full-stack application development.
+<br>
 
----
+🤖 **Interests**
+AI · ML · GenAI · LLMs
 
-## Education
+<br>
 
-**Malaviya National Institute of Technology, Jaipur**
+🧠 **Problem Solving**
+DSA · Graphs · Optimization
 
-B.Tech in Electronics & Communication Engineering
+<br>
 
-`2022 – 2026`
+🔬 **Research**
+Graph Learning · CVRP
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-### Let's Connect
+## ✦ WHAT I WORK WITH
 
-<a href="https://github.com/ShivamMittal-18">GitHub</a>
-  ·   <a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">LinkedIn</a>
+</div>
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 💻
+
+**LANGUAGES**
+
+`Java`
+`Python`
+`C++`
+`JavaScript`
+`TypeScript`
+
+</td>
+
+<td align="center" width="25%">
+
+### 🌐
+
+**DEVELOPMENT**
+
+`Next.js`
+`React`
+`Node.js`
+`Express`
+`Tailwind`
+
+</td>
+
+<td align="center" width="25%">
+
+### 🤖
+
+**AI / ML**
+
+`PyTorch`
+`TensorFlow`
+`Scikit-Learn`
+`Pandas`
+`NumPy`
+
+</td>
+
+<td align="center" width="25%">
+
+### ⚙️
+
+**TOOLS**
+
+`MongoDB`
+`PostgreSQL`
+`Git`
+`Docker`
+`Vercel`
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ✦ SELECTED PROJECTS
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ ResearchMind
+
+**Multi-Agent AI Research System**
+
+An AI research platform that coordinates specialized agents to search, analyze and synthesize information into structured reports.
+
+**`Python` · `LangChain` · `LLMs` · `Tavily` · `Streamlit`**
+
+<br>
+
+<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### ◈ HLGP / CVRP
+
+**Hierarchical Learning for Graph Partitioning**
+
+Research-oriented work reproducing HLGP approaches for large-scale **Capacitated Vehicle Routing Problems**.
+
+**`Python` · `PyTorch` · `Graph Learning` · `Optimization`**
+
+<br>
+
+<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Meetrix
+
+**Enterprise Video Conferencing**
+
+A modern real-time video conferencing platform built for communication and collaboration.
+
+**`Next.js 14` · `Stream.io` · `Clerk` · `Tailwind`**
+
+<br>
+
+<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### ◈ SplitUp
+
+**Expense Management Platform**
+
+A modern application for managing group expenses, tracking contributions and simplifying settlements.
+
+**`Next.js 14` · `Convex` · `Tailwind`**
+
+<br>
+
+<a href="https://github.com/ShivamMittal-18">VIEW PROJECT →</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## ✦ EXPERIENCE
+
+### 🔬 ML Research Intern
+
+**IIT (ISM) Dhanbad**
+`May 2026 — July 2026`
+
+Reproduced and experimented with **HLGP models for CVRP** using Python and PyTorch.
+
+<br>
+
+### 💻 Full Stack Developer Intern
+
+**Re-Verse Green Clothing Pvt. Ltd.**
+`May 2025 — July 2025`
+
+Built a **Newsletter Management System** and worked across the full-stack development lifecycle.
+
+</td>
+
+<td width="50%" valign="top">
+
+## ✦ EDUCATION
+
+### 🎓 MNIT Jaipur
+
+**B.Tech — Electronics & Communication Engineering**
+
+`2022 — 2026`
+
+<br>
+
+### COURSEWORK & INTERESTS
+
+`Data Structures & Algorithms`
+
+`Machine Learning`
+
+`Deep Learning`
+
+`Database Systems`
+
+`Computer Networks`
+
+`Artificial Intelligence`
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ✦ CURRENTLY EXPLORING
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+**01**
+
+### AI / GENAI
+
+LLMs
+AI Agents
+RAG
+NLP
+
+</td>
+
+<td align="center" width="25%">
+
+**02**
+
+### SOFTWARE
+
+Backend Systems
+System Design
+APIs
+Scalability
+
+</td>
+
+<td align="center" width="25%">
+
+**03**
+
+### PROBLEM SOLVING
+
+DSA
+Graph Algorithms
+Dynamic Programming
+Optimization
+
+</td>
+
+<td align="center" width="25%">
+
+**04**
+
+### RESEARCH
+
+Graph Learning
+CVRP
+ML Reproduction
+Experimentation
+
+</td>
+</tr>
+</table>
+
+---
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## ✦ ENGINEERING MINDSET
+
+> **Don't just use the technology. Understand it.**
+
+I enjoy going beyond tutorials and documentation — implementing concepts, debugging failures and understanding what happens underneath.
+
+**Theory → Implementation → Experiment → Understanding**
+
+</td>
+
+<td width="50%" valign="top">
+
+## ✦ WHAT'S NEXT?
+
+I'm currently focused on becoming a stronger **software engineer** while going deeper into **AI/ML and intelligent systems**.
+
+The goal isn't to know everything.
+
+It's to become really good at **building things that matter.**
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ✦ LET'S CONNECT
+
+<br>
+
+<a href="https://github.com/ShivamMittal-18">
+
+**GITHUB**
+
+</a>
+
+    ◆    
+
+<a href="https://www.linkedin.com/in/shivam-kr-mittal-62bb9130a">
+
+**LINKEDIN**
+
+</a>
 
 <br><br>
 
-<sub>Building software. Exploring AI. Solving problems.</sub>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### `BUILD • LEARN • SOLVE • REPEAT`
+
+<br>
+
+<sub>© 2026 Shivam Mittal</sub>
 
 </div>
